@@ -27,8 +27,7 @@ How can customers pay?
 FreClean supports:
 
 1. Crypto through the CeloHT dApp
-2. Visa
-3. Mastercard
+2. USDT 
 4. Cash
 5. Face-to-face payments
 
